@@ -1,18 +1,51 @@
-# 💫 About Me:
- 👋 Hi, I'm Tabasam Imdad<br><br>💡 AI Developer | Computer Vision Enthusiast**<br><br><br><br> 🚀 About Me<br><br>🎓 I am studying **Artificial Intelligence & Machine Learning**<br> 🤖 Passionate about **AI, Web Development, and Computer Vision**<br> 🧠 Love building intelligent systems and solving real-world problems<br> 📈 Continuously learning and improving my skills<br><br><br><br> 🛠️ Tech Stack<br><br> 💻 Programming Languages<br><br> 🐍 Python<br> ⚡ C++<br> 🌐 JavaScript<br> 🎨 HTML & CSS<br><br> ⚙️ Frameworks & Libraries<br><br>⚛️ React<br>🔥 TensorFlow<br>🧠 PyTorch<br><br> 🧰 Tools & Technologies<br><br> 🗂️ Git<br> 🐳 Docker<br><br><br><br> 🚀 Projects<br><br> 🧠 Skin Cancer Detection<br><br> AI model for detecting skin cancer using deep learning<br> Technologies: Python, TensorFlow / PyTorch, Computer Vision<br><br>🦴 Bone Crack Detection<br><br> Computer vision system to detect bone fractures from images<br> Technologies: Python, Deep Learning, Image Processing<br><br> 👁️ Detection Projects<br><br>Multiple AI-based detection systems<br> Focused on real-world applications using Computer Vision<br><br><br><br>🔭 Currently Working On<br><br> 🤖 Advanced AI & Machine Learning Projects<br> 👁️ Computer Vision Systems<br>🌐 React-based Web Applications<br><br>---<br><br> 📚 Currently Learning<br><br> Deep Learning<br> Computer Vision<br><br><br><br> 🤝 Let's Collaborate<br><br>💡 Open to collaboration on AI & Web projects<br> 🚀 Interested in innovative and impactful ideas<br><br><br><br><br><br> 📫 Connect With Me<br><br>📧 Email: *your-email-here*<br>💼 LinkedIn: *your-linkedin-here*<br><br><br> ⚡ Fun Fact<br><br>> I enjoy building AI systems that solve real-world problems 🚀<br><br><br><br>⭐ If you like my work, consider giving a star to my repositories!**<br>
+# Hi, I'm Tabasam Imdad 👋
 
+**AI & Computer Vision Developer | Medical AI & Full-Stack Web Apps**
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Tabasam Imdad) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Tabasam Imdad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Tabasam Imdad) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@tabasam imdad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tabasamimdad12@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=tabasam409&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=tabasam409&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=tabasam409&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build practical AI systems and modern web applications — from medical image segmentation (**U-Net**, **CNNs**) and real-time object detection (**YOLOv8 / YOLOv4**, **OpenCV**) to responsive **React** and **Flask** platforms.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=tabasam409&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| 🔬 **[Skin-Cancer-Detection](https://github.com/tabasam409/Skin-Cancer-Detection)** | Final Year Project — Skin lesion segmentation (96% val accuracy) & Flask diagnostic web app | `Python` `TensorFlow` `U-Net` `Flask` `OpenCV` |
+| 💰 **[SMFinTrack_Project](https://github.com/tabasam409/SMFinTrack_Project)** | Personal finance tracking, budgeting & role-protected admin analytics platform | `React 19` `Vite` `React Router` `JavaScript` |
+| 🦴 **[Bone-Fracture-Detection](https://github.com/tabasam409/Bone-Fracture-Detection)** | Medical AI CNN classifier with CLI inference script for X-ray fracture detection | `Python` `TensorFlow` `Keras` `OpenCV` |
+| 🐦 **[Bird-Video-Recognition](https://github.com/tabasam409/Bird-Video-Recognition)** | Automated bird detection & tracking in video streams | `Python` `YOLOv8` `Ultralytics` `OpenCV` |
+| 🚨 **[Car-Accident-Detection-YOLO](https://github.com/tabasam409/Car-Accident-Detection-YOLO)** | Vehicle accident detection from traffic imagery using YOLOv4 | `Python` `YOLOv4` `OpenCV DNN` |
+| 🚨 **[Accident-Detection](https://github.com/tabasam409/Accident-Detection)** | Deep learning CNN traffic accident classifier | `Python` `TensorFlow` `Keras` |
+
+---
+
+### 🛠️ Tech Stack
+
+**AI, Machine Learning & Computer Vision**  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+**Web Development & Tools**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+![Tabasam's GitHub stats](https://github-readme-stats.vercel.app/api?username=tabasam409&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tabasam409&layout=compact&theme=dark&hide_border=true)
+
+---
+
+### 📫 Connect With Me
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tabasamimdad12@gmail.com)
