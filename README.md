@@ -40,12 +40,5 @@ I build practical AI systems and modern web applications — from medical image 
 
 ---
 
-### 📊 GitHub Stats
-
-![Tabasam's GitHub stats](https://github-readme-stats.vercel.app/api?username=tabasam409&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tabasam409&layout=compact&theme=dark&hide_border=true)
-
----
-
 ### 📫 Connect With Me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tabasamimdad12@gmail.com)
